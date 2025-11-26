@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unir PDFs Grátis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Unir PDFs Grátis</h1>
+        <p class="subtitle">Selecione os PDFs que deseja unir. Tudo acontece no seu navegador, seus arquivos não são enviados para nenhum servidor.</p>
+        
+        <div class="upload-area">
+            <input type="file" id="pdfInput" accept=".pdf" multiple>
+            <label for="pdfInput" class="upload-label">
+                <span class="upload-icon">📄</span>
+                <span>Clique aqui ou arraste os PDFs</span>
+            </label>
+        </div>
+
+        <div id="fileList" class="file-list"></div>
+
+        <button id="mergeBtn" class="merge-btn" disabled>Unir PDFs</button>
+
+        <div id="status" class="status"></div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
